@@ -1,10 +1,12 @@
 # AdCraft AI 🚀
+<p align="center">
+  <img width="1916" height="928" alt="AdCraft AI Dashboard" src="https://github.com/user-attachments/assets/986ab6b9-fbc4-489b-b00e-0b0652cc2a3c" />
 
-\<p align="center">   \<img width="1920" height="848" alt="AdCraft AI" src="[https://github.com/user-attachments/assets/70feb092-4224-4896-9a5e-c41811c1395a](https://github.com/user-attachments/assets/70feb092-4224-4896-9a5e-c41811c1395a)" /> \</p>
+ <img width="1920" height="927" alt="AdCraft AI Creative Studio" src="https://github.com/user-attachments/assets/32268bd7-0ab3-406a-b583-c9ffc4e1040a" />
+ 
+<img width="1919" height="929" alt="AdCraft AI Image Generation" src="https://github.com/user-attachments/assets/b2516903-f576-437f-a460-3949a61c6e33" />
 
-\<p align="center">   \*\*AI-Powered Advertising Creative Studio\*\* \</p>
-
-\<p align="center">   \<a href="[https://adcraft-ai-neon.vercel.app/](https://adcraft-ai-neon.vercel.app/)">Live Demo\</a> ·   \<a href="[https://github.com/suraj536/adcraft-ai](https://github.com/suraj536/adcraft-ai)">GitHub Repository\</a> \</p>
+</p>
 
 AdCraft AI is an AI-powered advertising creative platform designed to help marketers, businesses, and content creators generate professional advertising copy and creative assets. It combines a chat-based experience with a dedicated Creative Studio, multiple AI providers, and workspace-based project organization.
 
